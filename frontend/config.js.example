@@ -1,0 +1,6 @@
+window.APP_CONFIG = {
+  API_BASE_URL: "https://your-api.example.com",
+  COGNITO_USER_POOL_ID: "your-region_XXXXXXXXX",
+  COGNITO_APP_CLIENT_ID: "your-cognito-app-client-id",
+  AWS_REGION: "your-region"
+};
